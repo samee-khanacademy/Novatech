@@ -119,8 +119,8 @@ function clientView(){
   const r=S.req,p=S.prop;
   switch(S.stage){
   case"none":return`<div class="card"><h2>Create your client account</h2><p class="sub">${A("A1")}Tell us about your company. The system checks the details and opens your account ${A("A2")}</p>
-   <div class="r2"><div><label for="co">Company name</label><input id="co" value="Bright Retail Sdn Bhd"></div><div><label for="cp">Contact person</label><input id="cp" value="Sarah Wong"></div></div>
-   <div class="r2"><div><label for="em">Email</label><input id="em" type="email" value="sarah@brightretail.example"></div><div><label for="pw">Password (8+ characters)</label><input id="pw" type="password" value="password1"></div></div>
+   <div class="r2"><div><label for="co">Company name</label><input id="co" value="Bright Retail Sdn Bhd"></div><div><label for="cp">Contact person</label><input id="cp" value="Monk Wong"></div></div>
+   <div class="r2"><div><label for="em">Email</label><input id="em" type="email" value="Monk@brightretail.example"></div><div><label for="pw">Password (8+ characters)</label><input id="pw" type="password" value="password1"></div></div>
    <div class="err" id="err"></div><button class="btn" data-do="register">Create account</button></div>`;
   case"registered":return`<div class="card"><h2>New project request</h2><p class="sub">${A("A3")}Describe what you need. The project manager is notified as soon as you submit ${A("A4")}</p>
    <label for="sol">Solution required</label><select id="sol">${Object.keys(WANT).map(o=>`<option>${o}</option>`).join("")}</select>
